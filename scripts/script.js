@@ -22,7 +22,7 @@ console.log(buildUrlMg().toString());
 async function fetchMovies() {
   const response = await fetch(buildUrlMf());
   if (!response.ok) {
-    throw new Error("it wa at this moment we knew..... we fucked up");
+    throw new Error("failed fetch");
   }
   const data = await response.json();
   movies = data.results;
@@ -30,7 +30,7 @@ async function fetchMovies() {
 async function fetchGenres() {
   const response = await fetch(buildUrlMg());
   if (!response.ok) {
-    throw new Error("it wa at this moment we knew..... we fucked up");
+    throw new Error("failed fetch");
   }
   const data = await response.json();
   genres = data.genres;
